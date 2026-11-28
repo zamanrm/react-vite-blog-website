@@ -12,11 +12,9 @@ Choose one option:
 - **Clone with Git:** If Git is installed, open a terminal and run:
 
   ```bash
-  git clone <repository-url>
+  git clone https://github.com/zamanrm/react-vite-blog-website
   cd react-vite-blog-website
   ```
-
-  Replace `<repository-url>` with the repository's URL.
 
 ### 2. Install Node.js
 
