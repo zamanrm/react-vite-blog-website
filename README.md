@@ -2,6 +2,12 @@
 
 A responsive React blog website built with Vite and Tailwind CSS. Blog posts are fetched from JSONPlaceholder.
 
+## Requirements
+
+- Node.js `20.19+` or `22.12+` (the current LTS release is recommended). npm is included with Node.js.
+- Internet access is needed to install npm dependencies and fetch posts from JSONPlaceholder.
+- No API key, environment variables, or global Vite/Tailwind installation is required. Vite and Tailwind are installed locally from the project dependencies.
+
 ## Download and run locally
 
 ### 1. Get the project files
@@ -38,6 +44,12 @@ Keep the terminal open while using the site. Open the local URL printed by Vite;
 
 ```text
 http://127.0.0.1:5173/
+```
+
+To explicitly bind the development server to `127.0.0.1`, use this instead of `npm run dev`:
+
+```bash
+npm run dev -- --host 127.0.0.1
 ```
 
 If port `5173` is already in use, Vite may print a different port. Use the URL shown in the terminal.
